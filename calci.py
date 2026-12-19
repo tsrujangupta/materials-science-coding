@@ -16,3 +16,14 @@ change_length = initial_length*change_temparature*expansion_coeffiecient
 print("Temparature in Kelvin"  ,  temparature_k , "K")
 print("Expansion" , change_length , "cm" )
 print("Density", density , "gm/cubic cm" )
+
+
+material = "Steel"
+density = 7.8
+mass = 540 #g
+is_heat_treated = True
+
+print(type(material))
+print(type(density))
+print(type(mass))
+print(type(is_heat_treated))
