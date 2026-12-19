@@ -25,3 +25,61 @@ hardness += 10
 hardness -= 35
 print(hardness)
 
+
+
+
+
+import pandas as pd
+
+data = {
+    "carbon": [0.20, 0.35, 0.45, 0.30],
+    "chromium": [1.0, 2.0, 3.0, 1.5],
+    "temperature": [800, 850, 900, 820],
+    "hardness": [180, 240, 310, 210]
+}
+
+df = pd.DataFrame(data)
+
+print(df)
+
+print(df.head())
+print(df.shape)
+print(df.describe())
+
+print(df["carbon"])
+print(df["hardness"]. mean())
+print(df["hardness"].max())
+
+df.to_csv("steel data.csv",index=False)
+print("dataset created sucessfully")
+
+new_data = pd.read_csv("steel data.csv")
+print(new_data)
+
+
+import pandas as pd
+data = { "carbon" : [0.20, 0.35, None, 0.30],
+ "chromium" : [1.0, 2.0, 3.0, 1.5],                                
+ "temperature":[800, 850, 900, 820],
+ "hardness" :[180, 240, 310, None] }
+
+df = pd.DataFrame(data)
+
+print(df.isnull())
+print(df.isnull().sum())
+
+print(df[df.isnull().any(axis=1)])
+
+clean_df = df.dropna()
+print(clean_df)
+
+clean_df = df.copy()
+
+clean_df["carbon"]=clean_df["carbon"].fillna(clean_df["carbon"].median())
+clean_df["hardness"]=clean_df["hardness"].fillna(clean_df["hardness"].median())
+
+print(clean_df)
+clean_df.to_csv("steel_data_cleaned.csv", index=False)
+
+print("cleaned data set saved sucessfully")
+
