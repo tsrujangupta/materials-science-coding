@@ -83,3 +83,41 @@ clean_df.to_csv("steel_data_cleaned.csv", index=False)
 
 print("cleaned data set saved sucessfully")
 
+
+#material = input("Enter Material name = ")
+#print("material selected =", material)
+
+#temperature = input("Enter temp : ")
+#print(type(temperature))
+
+#temperature = float(input("enter temp :"))
+
+#print(type(temperature))
+#print("Temperature of selected material :", temperature, "K")
+
+material = input("Enter material name: ")
+
+mass = float(input("Enter mass (grams): "))
+volume = float(input("Enter volume (cm3): "))
+
+density = mass / volume
+temperature = float(input("Enter temperature(C):"))
+
+temperature_K = temperature + 273 
+print("\n--- Material Report ---")
+print("Material:", material)
+print("Mass:", mass, "g")
+print("Volume:", volume, "cm3")
+print("Density:", density, "g/cm3")
+print("Temperature", temperature_K,"K")
+
+
+material = "stainless steel"
+
+print(material.upper())
+print(material.lower())
+print(material.title())
+
+print(len(material))
+
+print(material.replace("steel"),("alloy"))
