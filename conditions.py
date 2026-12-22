@@ -1,9 +1,13 @@
 #conditions
-
-carbon = float(input("enter : "))
+carbon = 0.35
+chromium = 2.0
 
 if carbon >= 0.2 and carbon <= 0.4:
-    print("acceptable")
+    print("Carbon content: Acceptable")
+else:
+    print("Carbon content: Not acceptable")
 
-else:    
-    print("not acceptable")
+if chromium >= 2.0:
+    print("Chromium content: High")
+else:
+    print("Chromium content: Low")
